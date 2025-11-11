@@ -931,8 +931,9 @@ if __name__ == "__main__":
             moveVCSDK(unpack, dest)
             if not args.keep_unpack:
                 shutil.rmtree(unpack)
-            if not args.skip_patch and args.major == 17: # Only apply patches to latest VS
-                patchPackages(dest)
+            if not args.skip_patch:
+                if args.major == 17 or args.major == 18: # Only apply patches to latest VS
+                    patchPackages(dest)
     finally:
         if tempcache != None:
             shutil.rmtree(tempcache)
