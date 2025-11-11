@@ -199,6 +199,12 @@ def setPackageSelection(args, packages):
         setPackageSelectionMSVC16(args, packages, args.msvc_version, "10.0.26100", "14.44.17.14", defaultPackages)
     elif args.msvc_version == "18.0":
         setPackageSelectionMSVC16(args, packages, args.msvc_version, "10.0.26100", "14.50.18.0", defaultPackages)
+    elif args.msvc_version == "18.1":
+        setPackageSelectionMSVC16(args, packages, args.msvc_version, "10.0.26100", "14.50.18.1", defaultPackages)
+    elif args.msvc_version == "18.2":
+        setPackageSelectionMSVC16(args, packages, args.msvc_version, "10.0.26100", "14.50.18.2", defaultPackages)
+    elif args.msvc_version == "18.3":
+        setPackageSelectionMSVC16(args, packages, args.msvc_version, "10.0.26100", "14.50.18.3", defaultPackages)
 
     elif args.msvc_version == "15.4":
         setPackageSelectionMSVC15(args, packages, args.msvc_version, "10.0.16299", "14.11", defaultPackages)
